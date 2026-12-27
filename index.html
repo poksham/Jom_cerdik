@@ -357,6 +357,8 @@ button.y::before {
 
 .ans-btn {
   display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
   align-items: center;
   gap: 16px;
   text-align: left;
@@ -858,7 +860,7 @@ function ask() {
       () => { ++i < list.length ? ask() : end(); },
       'btn-primary'
     );
-    m.querySelector('.app-card').append(nextBtn);
+    m.querySelector('.app-card').insertBefore(nextBtn, exitBtn);
   }
 
   const exitBtn = btn('Keluar Kuiz', subjects, 'btn-secondary');
