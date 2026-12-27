@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jom Cerdik: Kuiz Tahun 1–6</title>
+<meta name="claude:search" content="Permainan kuiz untuk murid sekolah rendah Tahun 1 hingga 6. Pilih tahun dan subjek (Matematik, Bahasa Melayu, English, Sains), jawab soalan dan kumpul bintang.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf6ff;--card:#fff;--ink:#14324a;--line:#14324a;--sun:#ffd23f;--ok:#9be38c;--no:#ffa9a0;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10222f;--card:#1b3446;--ink:#eef8ff;--line:#8fc3e6;--sun:#8a6a00;--ok:#24662f;--no:#8c3029;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#10222f;--card:#1b3446;--ink:#eef8ff;--line:#8fc3e6;--sun:#8a6a00;--ok:#24662f;--no:#8c3029;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.4 Fredoka,system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:20px}
+h1{font-size:2.2rem;margin:0}
+h2{font-size:1.4rem}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.one{grid-template-columns:1fr}
+button{font:600 1.1rem Fredoka,system-ui,sans-serif;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 4px 0 var(--line);cursor:pointer}
+button:active{transform:translateY(3px);box-shadow:none}
+.y{border-radius:50%;aspect-ratio:1;max-width:130px;width:100%;justify-self:center;font-size:2.4rem;background:var(--sun)}
+.sel{background:var(--sun)}.ok{background:var(--ok)}.no{background:var(--no)}
+small{display:block;font-size:.85rem;font-weight:400}
+body{background:radial-gradient(circle at 15% 8%,var(--b1) 0 60px,transparent 61px),radial-gradient(circle at 92% 30%,var(--b2) 0 90px,transparent 91px),var(--bg);min-height:80vh}
+:root{--b1:#ffe58a;--b2:#ffd0e4;--c1:#ffb3c7;--c2:#a8e6ff;--c3:#c9f29b;--c4:#d9c2ff;--c5:#ffcf99;--c6:#9ff0dc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--b1:#4a3f12;--b2:#4a2038;--c1:#80334d;--c2:#1d5874;--c3:#406321;--c4:#4d3880;--c5:#7d4a17;--c6:#17645a}}
+:root[data-theme=dark]{--b1:#4a3f12;--b2:#4a2038;--c1:#80334d;--c2:#1d5874;--c3:#406321;--c4:#4d3880;--c5:#7d4a17;--c6:#17645a}
+h1{text-align:center;font-size:2.6rem}h2{text-align:center}
+button{border:0;border-radius:26px;box-shadow:inset 0 -6px 0 #0002,0 6px 14px #0002;padding:18px 14px;transition:transform .12s}
+button:active{transform:scale(.94)}
+button:focus-visible{outline:4px solid var(--ink)}
+.g button:nth-child(6n+1){background:var(--c1)}.g button:nth-child(6n+2){background:var(--c2)}.g button:nth-child(6n+3){background:var(--c3)}.g button:nth-child(6n+4){background:var(--c4)}.g button:nth-child(6n+5){background:var(--c5)}.g button:nth-child(6n){background:var(--c6)}
+.g button.sel{outline:5px solid var(--ink)}.g button.sel::after{content:' ✔'}
+.g button.ok{background:var(--ok)}.g button.no{background:var(--no)}
+main>button{width:100%;margin-top:14px}
+.y{border-radius:38%;font-size:3rem}
+#t{text-align:center;font-weight:600;background:var(--card);border-radius:99px;padding:8px;font-size:1.3rem}
+.mascot{font-size:5rem;text-align:center;line-height:1.1}
+@media(prefers-reduced-motion:no-preference){.mascot{animation:b 1.8s ease-in-out infinite}@keyframes b{50%{transform:translateY(-10px)}}}
+:root:root:root{--bg:#7fdcff;--card:#fff;--ink:#1b1646;--line:#1b1646;--sun:#ffe100;--ok:#5dff6e;--no:#ff7b72;--b1:#fff24d;--b2:#ff8fd0;--c1:#ff8fb8;--c2:#4fd8ff;--c3:#a4f53d;--c4:#c9a3ff;--c5:#ffb02e;--c6:#3df0c4;color-scheme:light}
+body{background:radial-gradient(circle at 12% 7%,var(--b1) 0 70px,transparent 71px),radial-gradient(circle at 94% 28%,var(--b2) 0 90px,transparent 91px),radial-gradient(circle at 4% 75%,#b6ff5c 0 80px,transparent 81px),linear-gradient(#7fdcff,#d9f8ff) fixed}
+h1{color:#d6006c;text-shadow:3px 3px 0 #fff,6px 6px 0 #ffe100}
+h2{background:#fff;border-radius:99px;padding:8px 16px}
+main>p{background:#fff;border-radius:16px;padding:6px 12px;text-align:center}
+main>p:empty{display:none}
+#t+h2{background:#1b1646;color:#fff;border-radius:18px;padding:24px 16px;font-size:1.6rem;margin-bottom:28px}
+.g button.ans{display:flex;align-items:center;gap:14px;text-align:left}
+.ans::before{content:attr(data-l);flex:none;width:42px;height:42px;line-height:42px;border-radius:50%;background:#fff;text-align:center;font-size:1.4rem}
+.rainbow{text-align:center;font-size:2rem}
+</style>
+</head>
+<body><main id="m"></main>
+<footer style="text-align:center;padding:8px 16px 24px"><button id="mu" aria-pressed="false">🎵 Pasang muzik</button><p style="font-weight:600">app by poksham</p></footer>
+<script>
+{let ac,timer,k=0;const mu=document.getElementById('mu'),N=[262,330,392,440,392,330,294,330,392,523,440,392,330,294,262,294];
+const play=()=>{const f=N[k++%N.length],t=ac.currentTime;[f,f/2].forEach(h=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.15);g.gain.exponentialRampToValueAtTime(.001,t+1.8);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.9)})};
+mu.onclick=()=>{if(timer){clearInterval(timer);timer=0;mu.textContent='🎵 Pasang muzik'}else{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();play();timer=setInterval(play,900);mu.textContent='🔇 Tutup muzik'}mu.setAttribute('aria-pressed',!!timer)}}
+</script>
+<script>
+const Q={
+bm:[
+"Huruf vokal ialah|a|b|k;Suku kata: bu + ku =|buku|kubu|baju;Haiwan yang mengiau|kucing|lembu|ayam;Kita makan nasi menggunakan|sudu|kasut|pensel;Lawan 'besar'|kecil|tinggi|panjang",
+"Kata ganti nama diri pertama|saya|awak|dia;Lawan 'rajin'|malas|pandai|cergas;Ali ___ bola.|menendang|memakan|membaca;Penjodoh bilangan untuk kucing|ekor|buah|orang;Tanda di hujung ayat tanya|?|.|!",
+"Sinonim 'gembira'|riang|sedih|marah;Kata kerja ialah|berlari|meja|merah;Penjodoh bilangan untuk rumah|buah|batang|helai;Emak memasak ___ dapur.|di|ke|dari;Kata adjektif ialah|cantik|sekolah|tidur",
+"Imbuhan betul: Adik ___apu lantai.|meny|mem|men;Maksud 'ringan tulang'|rajin|malas|kurus;Kata hubung ialah|tetapi|sangat|itu;Ayat perintah ialah|Tutup pintu itu.|Siapa nama awak?|Wah, cantiknya!;Antonim 'mahal'|murah|bernilai|tinggi",
+"Maksud 'buah tangan'|hadiah|jari|buah-buahan;Ayat pasif ialah|Buku itu dibaca oleh Ani.|Ani membaca buku.|Ani suka buku.;Kata ganda yang betul|rama-rama|rama rama|ramarama;'Bagai aur dengan tebing' bermaksud|saling membantu|selalu bergaduh|sangat jauh;Kata seru ialah|Aduh|Akan|Atau",
+"'Seperti kacang lupakan kulit' bermaksud|tidak mengenang budi|suka makan|sangat rajin;Ayat yang gramatis|Para murid sedang beratur.|Para murid-murid sedang beratur.|Semua murid-murid beratur.;Kata sendi: Surat itu ___ Puan Siti.|kepada|ke|di;Sinonim 'usaha'|ikhtiar|hasil|niat;Imbuhan apitan ada pada|kebersihan|berlari|makanan"],
+bi:[
+"Which one is a fruit?|apple|chair|shoe;The colour of the sky is|blue|pink|black;A is for|ant|ball|cat;How many legs does a cat have?|four|two|six;We read a|book|spoon|hat",
+"She ___ a girl.|is|am|are;Opposite of 'hot'|cold|warm|big;I see with my|eyes|ears|nose;Plural of 'box'|boxes|boxs|box;The fish ___ swim.|can|is|has",
+"They ___ playing.|are|is|am;He ___ to school every day.|goes|go|going;___ apple|an|a|two;A person who helps sick people|doctor|farmer|pilot;The cat is ___ the table.|under|at|of",
+"Yesterday, I ___ a cake.|ate|eat|eating;Comparative of 'good'|better|gooder|best;This bag is ___. It belongs to me.|mine|my|me;Which is an adverb?|quickly|quick|quickness;___ are you late?|Why|Who|Which",
+"I ___ finished my work.|have|has|am;She is the ___ in class.|tallest|taller|tall;If it rains, we ___ inside.|will stay|stayed|staying;Synonym of 'happy'|glad|angry|tired;We waited ___ two hours.|for|since|at",
+"While I ___, the phone rang.|was sleeping|sleep|slept;The letter ___ by Ali.|was written|wrote|writing;Neither Sam nor I ___ ready.|am|are|be;Opposite of 'ancient'|modern|old|huge;He said he ___ tired.|was|is being|be"],
+sn:[
+"Deria untuk mendengar|telinga|mata|hidung;Benda hidup ialah|pokok|batu|kerusi;Gula dirasa dengan|lidah|kulit|telinga;Ikan bernafas melalui|insang|hidung|kulit;Magnet menarik|paku besi|getah|kertas",
+"Haiwan yang bertelur|ayam|kucing|lembu;Tumbuhan memerlukan|air dan cahaya matahari|gula-gula|pasir sahaja;Ais yang dipanaskan akan|cair|membeku|menjadi batu;Bayang terhasil apabila cahaya|dihalang|dipantulkan cermin sahaja|dipadamkan;Litar lengkap menyebabkan mentol|menyala|pecah|cair",
+"Gigi untuk memotong makanan|kacip|taring|geraham;Haiwan herbivor|lembu|harimau|helang;Kutub magnet yang sama akan|menolak|menarik|melekat;Bahan yang menyerap air|kain kapas|plastik|kaca;Planet tempat kita tinggal|Bumi|Marikh|Zuhrah",
+"Organ untuk bernafas|peparu|perut|ginjal;Proses tumbuhan membuat makanan|fotosintesis|pencernaan|penyejatan;Unit suhu|°C|kg|cm;Cahaya bergerak secara|lurus|bengkok|berpusing;Air menjadi wap melalui|penyejatan|kondensasi|pembekuan",
+"Mikroorganisma dalam yis|kulat|virus|alga;Tenaga daripada bateri ialah tenaga|kimia|bunyi|angin;Mentol dalam litar selari|lebih terang daripada siri|sentiasa padam|tidak perlu wayar;Besi berkarat memerlukan|air dan udara|cahaya sahaja|pasir;Pusat Sistem Suria|Matahari|Bumi|Bulan",
+"Bumi beredar mengelilingi Matahari dalam|365¼ hari|24 jam|30 hari;Gerhana bulan berlaku apabila|Bumi di antara Matahari dan Bulan|Bulan di antara Matahari dan Bumi|Matahari di antara Bumi dan Bulan;Daya yang melawan gerakan|geseran|graviti bulan|apungan;Cara mengawet ikan|pengasinan|direndam air paip|dijemur dalam hujan;Haiwan berdarah sejuk|katak|kucing|burung"]};
+const X={
+bm:'panjang-pendek,tinggi-rendah,gemuk-kurus,panas-sejuk,siang-malam,buka-tutup,naik-turun,masuk-keluar,atas-bawah,depan-belakang,kiri-kanan,jauh-dekat,cepat-lambat,keras-lembut,basah-kering,bersih-kotor,baru-lama,banyak-sedikit,berat-ringan,terang-gelap,hidup-mati,suka-benci,datang-pergi,tua-muda,kuat-lemah,luas-sempit,tebal-nipis,dalam-cetek,manis-pahit,kaya-miskin,berani-penakut,rajin-malas,mula-tamat,menang-kalah,kasar-halus,senang-susah,tajam-tumpul,penuh-kosong,betul-salah,untung-rugi,jujur-khianat,pemurah-kedekut,sombong-merendah diri,maju-mundur,timbul-tenggelam,subur-tandus,gembira-sedih,aman-kacau,puji-keji,pasang-surut',
+bi:'kucing-cat,anjing-dog,ikan-fish,burung-bird,lembu-cow,kambing-goat,kuda-horse,itik-duck,arnab-rabbit,gajah-elephant,rumah-house,sekolah-school,buku-book,pensel-pencil,meja-table,kerusi-chair,pintu-door,tingkap-window,katil-bed,jam-clock,air-water,susu-milk,nasi-rice,roti-bread,telur-egg,epal-apple,pisang-banana,pokok-tree,bunga-flower,daun-leaf,matahari-sun,bulan-moon,bintang-star,hujan-rain,awan-cloud,sungai-river,laut-sea,gunung-mountain,pulau-island,hutan-forest,dapur-kitchen,perpustakaan-library,jambatan-bridge,jiran-neighbour,petani-farmer,jururawat-nurse,payung-umbrella,cermin-mirror,tangga-stairs,pelangi-rainbow',
+sn:'Organ yang mengepam darah-jantung,Organ untuk bernafas-peparu,Organ untuk berfikir-otak,Organ yang menapis darah-ginjal,Tempat makanan mula dicerna-mulut,Deria untuk melihat-mata,Deria untuk menghidu-hidung,Deria untuk merasa-lidah,Deria sentuhan-kulit,Rangka yang melindungi otak-tengkorak,Menyerap air untuk tumbuhan-akar,Tempat utama tumbuhan membuat makanan-daun,Menyokong tumbuhan-batang,Bahagian pokok yang menjadi buah-bunga,Haiwan makan tumbuhan sahaja-herbivor,Haiwan makan daging sahaja-karnivor,Haiwan makan tumbuhan dan daging-omnivor,Anak katak-berudu,Peringkat kupu-kupu sebelum dewasa-pupa,Alat pernafasan ikan-insang,Pepejal menjadi cecair-peleburan,Cecair menjadi pepejal-pembekuan,Cecair menjadi wap-penyejatan,Wap menjadi cecair-kondensasi,Alat mengukur suhu-termometer,Alat mengukur masa-jam randik,Alat mengukur panjang-pembaris,Alat mengukur isi padu cecair-silinder penyukat,Alat menunjukkan arah-kompas,Alat melihat benda halus-mikroskop,Alat melihat bintang-teleskop,Sumber cahaya semula jadi terbesar-Matahari,Satelit semula jadi Bumi-Bulan,Planet paling hampir dengan Matahari-Utarid,Planet paling besar-Musytari,Planet bercincin paling jelas-Zuhal,Planet merah-Marikh,Planet paling panas-Zuhrah,Gas yang kita sedut untuk hidup-oksigen,Gas diserap tumbuhan semasa fotosintesis-karbon dioksida,Daya yang menarik objek ke Bumi-graviti,Daya yang melawan gerakan permukaan-geseran,Bahan yang mengalirkan elektrik-kuprum,Bahan lut sinar-kaca jernih,Bahan kenyal-getah,Sumber tenaga litar lampu suluh-sel kering,Pembuka dan penutup litar-suis,Cara mengawet dengan garam-pengasinan,Cara mengawet dalam tin-pengetinan,Haiwan menyusukan anak dan boleh terbang-kelawar'};
+const T=[30,20,10];let lv=1,n=10,tm;
+const S={mt:"🔢 Matematik",bm:"📚 Bahasa Melayu",bi:"🔤 English",sn:"🔬 Sains"};
+const m=document.getElementById('m');
+let yr,sub,list,i,score,stars={};
+try{stars=JSON.parse(localStorage.getItem('jc')||'{}')||{}}catch(e){}
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+function math(){
+ let a,b,q,v,u='';
+ const t=r(0,1);
+ if(yr==1){a=r(2,10);b=r(1,a);q=t?`${a} + ${b}`:`${a} − ${b}`;v=t?a+b:a-b}
+ else if(yr==2){if(t){a=r(20,500);b=r(10,400);q=`${a} + ${b}`;v=a+b}else{a=r(2,5);b=r(2,10);q=`${a} × ${b}`;v=a*b}}
+ else if(yr==3){a=r(3,9);b=r(3,12);if(t){q=`${a} × ${b}`;v=a*b}else{q=`${a*b} ÷ ${a}`;v=b}}
+ else if(yr==4){if(t){a=r(12,99);b=r(3,9);q=`${a} × ${b}`;v=a*b}else{a=r(2,12);b=r(3,12);q=`Perimeter segi empat ${a} cm × ${b} cm`;v=2*(a+b);u=' cm'}}
+ else if(yr==5){if(t){a=r(1,9)*10;b=r(2,20)*10;q=`${a}% daripada ${b}`;v=a*b/100}else{a=r(3,12);b=r(3,12);q=`Luas segi empat ${a} cm × ${b} cm`;v=a*b;u=' cm²'}}
+ else{if(t){a=r(2,20);b=r(2,9);const c=r(2,9);q=`${a} + ${b} × ${c}`;v=a+b*c}else{a=r(2,9)*3;b=r(2,9)*3;const c=a+b+r(1,5)*3;q=`Purata ${a}, ${b} dan ${c}`;v=(a+b+c)/3}}
+ const w=new Set();while(w.size<2){const x=v+r(-5,5);if(x!=v&&x>=0)w.add(x)}
+ return [q,v+u,...[...w].map(x=>x+u)];
+}
+function show(h){clearInterval(tm);m.innerHTML=h;scrollTo(0,0)}
+function btn(label,fn,cls=''){const b=document.createElement('button');b.innerHTML=label;b.className=cls;b.onclick=fn;return b}
+function home(){
+ show('<div class="mascot" aria-hidden="true">🦉</div><h1>Jom Cerdik</h1><div class="rainbow" aria-hidden="true">🌈 ⭐ 🎈 🚀 🎨</div><h2>Kamu Tahun berapa?</h2><div class="g"></div>');
+ for(let y=1;y<=6;y++)m.lastChild.append(btn(y,()=>{yr=y;subjects()},'y'));
+}
+function subjects(){
+ show(`<h1>Tahun ${yr}</h1><h2>Pilih subjek</h2><div class="g one"></div>`);
+ for(const k in S)m.lastChild.append(btn(`${S[k]}<small>${'⭐'.repeat(stars[yr+k]||0)||'Belum ada bintang'}</small>`,()=>setup(k)));
+ m.lastChild.append(btn('Tukar tahun',home));
+}
+function setup(k){
+ show(`<h1>${S[k]}</h1><h2>Tahap</h2><div class="g one"></div><h2>Bilangan soalan</h2><div class="g"></div><p></p>`);
+ const [a,b]=m.querySelectorAll('.g');
+ const pick=(box,vals,cur,label,set)=>vals.forEach(v=>{const e=btn(label(v),()=>{set(v);setup(k)},v===cur?'sel':'');e.setAttribute('aria-pressed',v===cur);box.append(e)});
+ pick(a,[1,2,3],lv,v=>`Tahap ${v}${v==1?' (paling senang)':v==3?' (paling susah)':''}<small>${T[v-1]} saat setiap soalan</small>`,v=>lv=v);
+ pick(b,[10,20,30,40,50],n,v=>v+' soalan',v=>n=v);
+ m.append(btn('Mula',()=>start(k),'ok'),btn('Kembali',subjects));
+}
+function maths(){const seen=new Map();while(seen.size<n){const q=math();seen.set(q[0],q)}return [...seen.values()]}
+function bank(k){
+ const p=X[k].split(',').map(s=>{const d=s.lastIndexOf('-');return [s.slice(0,d),s.slice(d+1)]});
+ const extra=p.map(([a,b])=>[k=='bm'?`Lawan perkataan '${a}'`:k=='bi'?`'${a}' dalam bahasa Inggeris ialah`:a,b,...mix(p.filter(x=>x[1]!==b)).slice(0,2).map(x=>x[1])]);
+ return mix([...Q[k][yr-1].split(';').map(s=>s.split('|')),...extra]).slice(0,n);
+}
+function start(k){
+ sub=k;i=0;score=0;
+ list=k=='mt'?maths():bank(k);
+ ask();
+}
+function ask(){
+ const [q,c,...w]=list[i];
+ show(`<p>${S[sub]}, Tahun ${yr}. Soalan ${i+1} daripada ${list.length}</p><p id="t"></p><h2></h2><div class="g one"></div><p role="status"></p>`);
+ m.querySelector('h2').textContent=q;
+ const box=m.querySelector('.g'),msg=m.querySelector('[role=status]');let done=false;
+ mix([c,...w]).forEach((o,j)=>{
+  const b=btn('',()=>finish(b,o));
+  b.textContent=o;b.dataset.l='ABC'[j];b.classList.add('ans');box.append(b);
+ });
+ function finish(b,o){
+  if(done)return;done=true;clearInterval(tm);
+  if(o===c){score++;b.className='ok';msg.textContent='Betul! Syabas! 🎉'}
+  else{if(b)b.className='no';msg.textContent=(b?'Belum tepat':'Masa tamat')+'. Jawapan: '+c}
+  m.append(btn(i+1<list.length?'Soalan seterusnya':'Lihat markah',()=>{++i<list.length?ask():end()}));
+ }
+ m.append(btn('Keluar',subjects));
+ const stop=Date.now()+T[lv-1]*1000,el=document.getElementById('t');
+ const tick=()=>{const s=Math.max(0,Math.ceil((stop-Date.now())/1000));el.textContent=`⏱️ ${s} saat (Tahap ${lv})`;if(!s)finish()};
+ tm=setInterval(tick,250);tick();
+}
+function end(){
+ const p=score/list.length,s=p>=.9?3:p>=.6?2:p>0?1:0,k=yr+sub;
+ stars[k]=Math.max(s,stars[k]||0);
+ try{localStorage.setItem('jc',JSON.stringify(stars))}catch(e){}
+ show(`<h1>${'⭐'.repeat(s)||'💪'}</h1><h2>Markah kamu: ${score} daripada ${list.length}</h2><div class="g one"></div>`);
+ m.lastChild.append(btn('Main lagi',()=>start(sub)),btn('Pilih subjek lain',subjects));
+}
+home();
+</script>
+</body>
+</html>
